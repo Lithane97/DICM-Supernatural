@@ -593,7 +593,7 @@
     },
     "gui/DI_character_editor_templates/DI_ce_tracked_trait_marker_buttons.gui": {
       "kind": "generated",
-      "last_written_hash": "70c3b32a8862a346189bef0cce75f8037d7e037ffdaa0a9ceaff55b71c11cba3"
+      "last_written_hash": "4d5249b47539a2bb102072c967a55e844aa9b9f925d5627015a930061818ebf9"
     },
     "common/scripted_effects/DI_trait_effects.txt": {
       "kind": "generated",
