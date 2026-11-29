@@ -1,0 +1,236 @@
+﻿DI_add_trait_xp = {
+    switch = {
+        trigger = $TRACK$
+
+        flag:alchemy = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = alchemy
+                value = $VALUE$
+            }
+        }
+        flag:artisan = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = artisan
+                value = $VALUE$
+            }
+        }
+        flag:bandit = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = bandit
+                value = $VALUE$
+            }
+        }
+        flag:bow = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = bow
+                value = $VALUE$
+            }
+        }
+        flag:caravaneer = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = caravaneer
+                value = $VALUE$
+            }
+        }
+        flag:combat_magic = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = combat_magic
+                value = $VALUE$
+            }
+        }
+        flag:creditor = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = creditor
+                value = $VALUE$
+            }
+        }
+        flag:cultist = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = cultist
+                value = $VALUE$
+            }
+        }
+        flag:danger = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = danger
+                value = $VALUE$
+            }
+        }
+        flag:demon_reputation = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = demon_reputation
+                value = $VALUE$
+            }
+        }
+        flag:demonology = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = demonology
+                value = $VALUE$
+            }
+        }
+        flag:falconer = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = falconer
+                value = $VALUE$
+            }
+        }
+        flag:foot = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = foot
+                value = $VALUE$
+            }
+        }
+        flag:hell_powers = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = hell_powers
+                value = $VALUE$
+            }
+        }
+        flag:horse = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = horse
+                value = $VALUE$
+            }
+        }
+        flag:hunter = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = hunter
+                value = $VALUE$
+            }
+        }
+        flag:hybrid_lycanthropy = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = hybrid_lycanthropy
+                value = $VALUE$
+            }
+        }
+        flag:hybrid_vampirism = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = hybrid_vampirism
+                value = $VALUE$
+            }
+        }
+        flag:instability = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = instability
+                value = $VALUE$
+            }
+        }
+        flag:lycanthropy = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = lycanthropy
+                value = $VALUE$
+            }
+        }
+        flag:magic_potential = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = magic_potential
+                value = $VALUE$
+            }
+        }
+        flag:marauder = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = marauder
+                value = $VALUE$
+            }
+        }
+        flag:monster_hunting = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = monster_hunting
+                value = $VALUE$
+            }
+        }
+        flag:poacher = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = poacher
+                value = $VALUE$
+            }
+        }
+        flag:power_saturation = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = power_saturation
+                value = $VALUE$
+            }
+        }
+        flag:secret_knowledge = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = secret_knowledge
+                value = $VALUE$
+            }
+        }
+        flag:thief = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = thief
+                value = $VALUE$
+            }
+        }
+        flag:travel = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = travel
+                value = $VALUE$
+            }
+        }
+        flag:trickster = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = trickster
+                value = $VALUE$
+            }
+        }
+        flag:wit = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = wit
+                value = $VALUE$
+            }
+        }
+        flag:witch_hunting = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = witch_hunting
+                value = $VALUE$
+            }
+        }
+        flag:wolf_pack = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                track = wolf_pack
+                value = $VALUE$
+            }
+        }
+        fallback = {
+            add_trait_xp = {
+                trait = $TRAIT$
+                value = $VALUE$
+            }
+        }
+    }
+}

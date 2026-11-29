@@ -1,0 +1,823 @@
+﻿### Add All Lifestyle Perks
+DI_ce_add_all_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_demon_present_effect = yes
+                DI_lifestyle_diplomacy_present_effect = yes
+                DI_lifestyle_hunter_present_effect = yes
+                DI_lifestyle_hybrid_present_effect = yes
+                DI_lifestyle_intrigue_present_effect = yes
+                DI_lifestyle_learning_present_effect = yes
+                DI_lifestyle_magic_present_effect = yes
+                DI_lifestyle_martial_present_effect = yes
+                DI_lifestyle_stewardship_present_effect = yes
+                DI_lifestyle_vampire_present_effect = yes
+                DI_lifestyle_wanderer_present_effect = yes
+                DI_lifestyle_werewolf_present_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_demon_present_effect = yes
+            DI_lifestyle_diplomacy_present_effect = yes
+            DI_lifestyle_hunter_present_effect = yes
+            DI_lifestyle_hybrid_present_effect = yes
+            DI_lifestyle_intrigue_present_effect = yes
+            DI_lifestyle_learning_present_effect = yes
+            DI_lifestyle_magic_present_effect = yes
+            DI_lifestyle_martial_present_effect = yes
+            DI_lifestyle_stewardship_present_effect = yes
+            DI_lifestyle_vampire_present_effect = yes
+            DI_lifestyle_wanderer_present_effect = yes
+            DI_lifestyle_werewolf_present_effect = yes
+        }
+    }
+}
+
+### Remove All Lifestyle Perks
+DI_ce_remove_all_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_demon_present_no_effect = yes
+                DI_lifestyle_diplomacy_present_no_effect = yes
+                DI_lifestyle_hunter_present_no_effect = yes
+                DI_lifestyle_hybrid_present_no_effect = yes
+                DI_lifestyle_intrigue_present_no_effect = yes
+                DI_lifestyle_learning_present_no_effect = yes
+                DI_lifestyle_magic_present_no_effect = yes
+                DI_lifestyle_martial_present_no_effect = yes
+                DI_lifestyle_stewardship_present_no_effect = yes
+                DI_lifestyle_vampire_present_no_effect = yes
+                DI_lifestyle_wanderer_present_no_effect = yes
+                DI_lifestyle_werewolf_present_no_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_demon_present_no_effect = yes
+            DI_lifestyle_diplomacy_present_no_effect = yes
+            DI_lifestyle_hunter_present_no_effect = yes
+            DI_lifestyle_hybrid_present_no_effect = yes
+            DI_lifestyle_intrigue_present_no_effect = yes
+            DI_lifestyle_learning_present_no_effect = yes
+            DI_lifestyle_magic_present_no_effect = yes
+            DI_lifestyle_martial_present_no_effect = yes
+            DI_lifestyle_stewardship_present_no_effect = yes
+            DI_lifestyle_vampire_present_no_effect = yes
+            DI_lifestyle_wanderer_present_no_effect = yes
+            DI_lifestyle_werewolf_present_no_effect = yes
+        }
+    }
+}
+
+### Add All Demon Lifestyle Perks
+DI_ce_add_demon_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_demon_present_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_demon_present_effect = yes
+        }
+    }
+}
+
+### Remove All Demon Lifestyle Perks
+DI_ce_remove_demon_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_demon_present_no_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_demon_present_no_effect = yes
+        }
+    }
+}
+
+### Add All Diplomacy Lifestyle Perks
+DI_ce_add_diplomacy_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_diplomacy_present_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_diplomacy_present_effect = yes
+        }
+    }
+}
+
+### Remove All Diplomacy Lifestyle Perks
+DI_ce_remove_diplomacy_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_diplomacy_present_no_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_diplomacy_present_no_effect = yes
+        }
+    }
+}
+
+### Add All Hunter Lifestyle Perks
+DI_ce_add_hunter_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_hunter_present_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_hunter_present_effect = yes
+        }
+    }
+}
+
+### Remove All Hunter Lifestyle Perks
+DI_ce_remove_hunter_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_hunter_present_no_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_hunter_present_no_effect = yes
+        }
+    }
+}
+
+### Add All Hybrid Lifestyle Perks
+DI_ce_add_hybrid_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_hybrid_present_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_hybrid_present_effect = yes
+        }
+    }
+}
+
+### Remove All Hybrid Lifestyle Perks
+DI_ce_remove_hybrid_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_hybrid_present_no_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_hybrid_present_no_effect = yes
+        }
+    }
+}
+
+### Add All Intrigue Lifestyle Perks
+DI_ce_add_intrigue_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_intrigue_present_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_intrigue_present_effect = yes
+        }
+    }
+}
+
+### Remove All Intrigue Lifestyle Perks
+DI_ce_remove_intrigue_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_intrigue_present_no_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_intrigue_present_no_effect = yes
+        }
+    }
+}
+
+### Add All Learning Lifestyle Perks
+DI_ce_add_learning_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_learning_present_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_learning_present_effect = yes
+        }
+    }
+}
+
+### Remove All Learning Lifestyle Perks
+DI_ce_remove_learning_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_learning_present_no_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_learning_present_no_effect = yes
+        }
+    }
+}
+
+### Add All Magic Lifestyle Perks
+DI_ce_add_magic_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_magic_present_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_magic_present_effect = yes
+        }
+    }
+}
+
+### Remove All Magic Lifestyle Perks
+DI_ce_remove_magic_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_magic_present_no_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_magic_present_no_effect = yes
+        }
+    }
+}
+
+### Add All Martial Lifestyle Perks
+DI_ce_add_martial_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_martial_present_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_martial_present_effect = yes
+        }
+    }
+}
+
+### Remove All Martial Lifestyle Perks
+DI_ce_remove_martial_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_martial_present_no_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_martial_present_no_effect = yes
+        }
+    }
+}
+
+### Add All Stewardship Lifestyle Perks
+DI_ce_add_stewardship_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_stewardship_present_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_stewardship_present_effect = yes
+        }
+    }
+}
+
+### Remove All Stewardship Lifestyle Perks
+DI_ce_remove_stewardship_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_stewardship_present_no_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_stewardship_present_no_effect = yes
+        }
+    }
+}
+
+### Add All Vampire Lifestyle Perks
+DI_ce_add_vampire_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_vampire_present_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_vampire_present_effect = yes
+        }
+    }
+}
+
+### Remove All Vampire Lifestyle Perks
+DI_ce_remove_vampire_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_vampire_present_no_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_vampire_present_no_effect = yes
+        }
+    }
+}
+
+### Add All Wanderer Lifestyle Perks
+DI_ce_add_wanderer_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_wanderer_present_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_wanderer_present_effect = yes
+        }
+    }
+}
+
+### Remove All Wanderer Lifestyle Perks
+DI_ce_remove_wanderer_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_wanderer_present_no_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_wanderer_present_no_effect = yes
+        }
+    }
+}
+
+### Add All Werewolf Lifestyle Perks
+DI_ce_add_werewolf_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_werewolf_present_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_werewolf_present_effect = yes
+        }
+    }
+}
+
+### Remove All Werewolf Lifestyle Perks
+DI_ce_remove_werewolf_lifestyle = {
+    scope = character
+
+    effect = {
+        random_owned_story = {
+            limit = {
+                story_type = DI_misc_variables_story
+            }
+            save_scope_as = DI_story
+        }
+
+        if = {
+            limit = {
+                scope:DI_story = { has_variable = DI_pinned_char_var }
+            }
+            every_in_list = {
+                variable = pinned_characters
+                limit = {
+                    is_alive = yes
+                }
+                DI_lifestyle_werewolf_present_no_effect = yes
+            }
+        }
+        else = {
+            DI_lifestyle_werewolf_present_no_effect = yes
+        }
+    }
+}

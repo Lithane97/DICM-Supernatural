@@ -1,0 +1,3 @@
+# Local updater diagnostics can contain installation paths.
+/reports/*
+!/reports/building_requirement_overrides.json

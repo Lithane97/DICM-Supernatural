@@ -1,0 +1,15 @@
+﻿l_simp_chinese:
+
+ # AUTO-GENERATED court-position category labels
+ DI_court_position_category_county: "伯爵领"
+ DI_court_position_category_duchy: "公国"
+ DI_court_position_category_kingdom: "王国"
+ DI_court_position_category_empire: "帝国或更高"
+ DI_court_position_category_landless_adventurer: "无地冒险者"
+ DI_court_position_category_other: "其他职位"
+
+ # AUTO-GENERATED compatch court-position category labels
+ DI_court_position_category_target_county: "Supernatural County"
+ DI_court_position_category_target_kingdom: "Supernatural Kingdom"
+ DI_court_position_category_target_landless_adventurer: "Supernatural Landless Adventurer"
+ DI_court_position_category_target_other: "Supernatural Other Positions"

@@ -1,0 +1,15 @@
+﻿l_french:
+
+ # AUTO-GENERATED court-position category labels
+ DI_court_position_category_county: "Comté"
+ DI_court_position_category_duchy: "Duché"
+ DI_court_position_category_kingdom: "Royaume"
+ DI_court_position_category_empire: "Empire ou rang supérieur"
+ DI_court_position_category_landless_adventurer: "Aventurier sans terre"
+ DI_court_position_category_other: "Autres postes"
+
+ # AUTO-GENERATED compatch court-position category labels
+ DI_court_position_category_target_county: "Supernatural County"
+ DI_court_position_category_target_kingdom: "Supernatural Kingdom"
+ DI_court_position_category_target_landless_adventurer: "Supernatural Landless Adventurer"
+ DI_court_position_category_target_other: "Supernatural Other Positions"
