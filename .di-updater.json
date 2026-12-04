@@ -3,44 +3,36 @@
   "status": "ready",
   "base_di": {
     "name": "Divine Intervention Cheat Menu",
-    "descriptor_hash": "a12ccf13617ea3b0ab410fcb065cfba9d706aeeb4c6fb98464a3996991a54699"
+    "descriptor_hash": "f00a3cbad9bd4366585bf8466fb18a30f1b822c92e57aae2fab625230a0a936a"
   },
   "target_mod": {
     "name": "Supernatural",
     "descriptor_hash": "a9702b5188323960d7ceb449bd50899310806926f337f2c1a93a1fa231f16756"
   },
   "managed_files": {
-    "gui/DI_army_spawner_templates/DI_as_all_types_template.gui": {
-      "kind": "generated",
-      "last_written_hash": "8986493782a37d43f5afac000fa3e0e1199d2a064130fed88a7f6d586d944224"
-    },
-    "common/scripted_guis/DI_army_spawner_maa_sgui.txt": {
-      "kind": "generated",
-      "last_written_hash": "0c1e430c79d5ebe0736f56ad40570ff1943d16650b8a0f7fecea71ca8181aca2"
-    },
     "gui/DI_character_editor_templates/DI_ce_perk_points_tab.gui": {
       "kind": "generated",
-      "last_written_hash": "6684321cd2ecc87b78f453bc56a0cc4141b4b393780a5f052354c27bc4d827ef"
+      "last_written_hash": "f462fc09983161a217d2ba7a57d52f8c323a98c0637e6ee388350ae8973d0635"
     },
     "common/scripted_guis/DI_perk_point_sgui.txt": {
       "kind": "generated",
-      "last_written_hash": "42e4db4c79ff706c7a6125da7b341e6c59e2137c8739dfdbb3d588d3ac393eb9"
+      "last_written_hash": "19b4f7fad9ee76cf0f0e376930e324f763c3d29e40c54c2a30d53c4e0830beb3"
     },
     "common/scripted_effects/DI_lifestyle_present_effects.txt": {
       "kind": "generated",
-      "last_written_hash": "c158b332031827b8a7fe0633a884a5199f64342df731e4a189e03594c47dac5d"
+      "last_written_hash": "175d4f153622610087c355b9bdebd6189c548f7fdfb2104e0bdbd0554bb447c4"
     },
     "gui/DI_character_editor_templates/DI_ce_lifestyle_presents_template.gui": {
       "kind": "generated",
-      "last_written_hash": "65d4a0d1699c6b3259c88234291afb5f787e636abb81cf07d888d7704eecc698"
+      "last_written_hash": "27462d6007e8cd584a16ebcf92676543716af43ef0f1da6a5ca0a10e57d2b650"
     },
     "common/modifiers/DI_lifestyle_present_modifiers.txt": {
       "kind": "generated",
-      "last_written_hash": "950d9ef9f9b5d1adc4986d72b42aa1dfd9bd01e4696775253da7bf7d7627c051"
+      "last_written_hash": "ddc46dbf83d411fccc6f203fc6455c9522cd7e6bd3def825ec7dba6e404b1690"
     },
     "common/scripted_guis/DI_char_editor_lifestyle_present_sgui.txt": {
       "kind": "generated",
-      "last_written_hash": "d8d7449fa3468c7e6e7f07552d59675b5b47d8d20221f7742eeb28eb973566dc"
+      "last_written_hash": "47b28c18a6651854250ef0d4ffdd1691d59ca408ede84048d5a31dea3abd76a1"
     },
     "common/scripted_triggers/DI_tradition_dlc_triggers.txt": {
       "kind": "generated",
@@ -72,7 +64,7 @@
     },
     "gui/DI_character_editor_templates/DI_ce_presents_templates.gui": {
       "kind": "generated",
-      "last_written_hash": "1ccde009b8b68b364fc531af98819795eb04c73162b722e65b062bf26a236ea5"
+      "last_written_hash": "e6b0cd1f741a67dc651130b6b1dd58c1f08c663f0d5ba93827a849dc26596a71"
     },
     "common/scripted_guis/DI_ce_generated_authority_sgui.txt": {
       "kind": "generated",
@@ -116,416 +108,60 @@
     },
     "common/scripted_guis/DI_char_editor_present_sgui.txt": {
       "kind": "generated",
-      "last_written_hash": "7fcba6ba7db34ecf7153c1641df6cd6d537be20481a5a2e8120aa103084f43aa"
+      "last_written_hash": "81dd6a0ea1124ea80dc74e1f1987a033a34cbd3476a2ad735a18102bb5f49d85"
     },
     "events/DI_error_suppression.txt": {
       "kind": "baseline_copy",
-      "source_hash": "7d81ab9d9632d40ee7c8d2a4abeca60df08fa11f48a327f6d2134c0b139c1f5c",
-      "last_written_hash": "cdfed33945c00b577c4e7fb7701f5b567bf62f170e79734aa90637ca4f05ae6a"
+      "source_hash": "90f93a20a7f4184aa2e7b4e7aa53a3b9ad8e69d5bb6d931467b96b380ebfd46a",
+      "last_written_hash": "bc4ef3c08a7e0f837b994964b72074e2c996e70d4b346a0ac098ff05d95d2f58"
     },
     "gui/DI_title_manager_templates/DI_title_manager_building_list_template.gui": {
       "kind": "generated",
-      "last_written_hash": "a7352eebdf377618b204014384d0182b6900a4470934cf5685e9050f98a7be53"
+      "last_written_hash": "ded4e1f38f4d92a8bf8eb37b62509a85e97a44f8c23b730f45468c7668246375"
     },
     "gui/DI_title_manager_templates/DI_title_manager_building_level_selector_template.gui": {
       "kind": "generated",
-      "last_written_hash": "9aa009606af8e2f488755befe39c84efcc609704d96a2eb7057ca60e3caf9925"
+      "last_written_hash": "894e34903a245c5fd9d61664a34a5a898918fc283e406ff2ddfb5a71efea9f63"
     },
     "gui/DI_title_manager_templates/DI_title_manager_holding_type_list_template.gui": {
       "kind": "generated",
-      "last_written_hash": "2e48b26c10fbb44a1f4bbf64ba4c894b47593fe039a953f722b25c2ca694be28"
+      "last_written_hash": "ea86d54a6954a2859c4ef99d143fb913de5a14f8731536c9b7375208f905443a"
     },
     "common/scripted_guis/DI_title_manager_buildings_sgui.txt": {
       "kind": "generated",
-      "last_written_hash": "27755cf3023da1c2de0e8d9ebfccee82e72d225679efcb43728c7b4354d6f81b"
+      "last_written_hash": "68532261c010cb61a73fc4528a415168b48e1ea406738f33ac1cda7c811dec5d"
     },
     "common/scripted_effects/DI_title_manager_buildings_effects.txt": {
       "kind": "generated",
-      "last_written_hash": "b8c09c2652b377619778c1b72f1b7f32022983ae57bb307ad7a2f1a70d9da8ea"
+      "last_written_hash": "9d6e9d6df79ce9939ed959d8db231caa59f407c43f916880cdba001a8fddb359"
     },
     "common/scripted_guis/DI_title_manager_holdings_sgui.txt": {
       "kind": "generated",
-      "last_written_hash": "4a95bb77775886aa4191d5d90faac016b5a37a930375637a2c236c7e9085dd37"
+      "last_written_hash": "3e72ce4dbcbdc766c399740355663b92ae90cb450337914afb2d83c54fadfce7"
     },
     "localization/english/gui/DI_building_categories_l_english.yml": {
       "kind": "generated",
-      "last_written_hash": "1481a09f778149a38212eabe12a62474cb0c5efb75edbce5fb98f8e22586a507"
+      "last_written_hash": "67b2d1e8038c457ec4ecf4cdcfe93409bc907485b26e5ad5e15c123dfae576df"
     },
     "localization/english/gui/DI_holding_filters_l_english.yml": {
       "kind": "generated",
-      "last_written_hash": "a29863528c8562df00a57ee676c5a1054952eafc9b15926473aff4fb1f26f985"
-    },
-    "common/buildings/entrepot_district_buildings/zz_di_entrepot_district_buildings_0949867b46.txt": {
-      "kind": "generated",
-      "last_written_hash": "24fce95e795aef2f3f39bca3b4682d7a5ce01ad6975930494a55ff9785853cd5"
-    },
-    "common/buildings/great_district_buildings/zz_di_republic_great_plaza_district_buildings_07b62cd78a.txt": {
-      "kind": "generated",
-      "last_written_hash": "44954bbc41d493c1d280bf3dd1cbdfe8ef849833eac4c6e235975dd1b1da7f36"
-    },
-    "common/buildings/holding_buildings/zz_di_castle_buildings_9edf13bdb8.txt": {
-      "kind": "generated",
-      "last_written_hash": "caf718d9f13445546f2b67851eec578f7ae6d19737818fb769866331906a89d9"
-    },
-    "common/buildings/holding_buildings/zz_di_city_buildings_8482083009.txt": {
-      "kind": "generated",
-      "last_written_hash": "783687824f1ff5ad41201602f9419d3fa093ac9a8dbf02bc71977982abbe66a5"
-    },
-    "common/buildings/holding_buildings/zz_di_nomad_buildings_a3b8f37be3.txt": {
-      "kind": "generated",
-      "last_written_hash": "17494ccafb7cb9025a93a39beaed11d2238312337dc4d99ffe131b225b75d35d"
-    },
-    "common/buildings/holding_buildings/zz_di_temple_buildings_846551b1de.txt": {
-      "kind": "generated",
-      "last_written_hash": "b345423228bff4b7c05cf84f96833332af9f8a0d1d6cec8817646e984abc74da"
-    },
-    "common/buildings/holding_buildings/zz_di_temple_citadel_buildings_6126534331.txt": {
-      "kind": "generated",
-      "last_written_hash": "b5039b42bf8353e103bf9697a0713964841175020c4157d1683d8c4ff86991b4"
-    },
-    "common/buildings/holding_buildings/zz_di_tribal_buildings_4a40151da2.txt": {
-      "kind": "generated",
-      "last_written_hash": "ebb587274118339e445144cdcba1e33e695be25662a4502043bc5cf34fdcb100"
-    },
-    "common/buildings/holding_district_buildings/zz_di_castle_district_buildings_18890fc9fa.txt": {
-      "kind": "generated",
-      "last_written_hash": "4702dec1e6070ec84312939a2318a820fe2b7dbdc85ef2671b476bdd32d768ed"
-    },
-    "common/buildings/holding_district_buildings/zz_di_city_district_buildings_cb5ae8b682.txt": {
-      "kind": "generated",
-      "last_written_hash": "5e8fb50e3168f2b4e2d55f640ee9ad14049219918bc751b56b6a39f3fbe84cd5"
-    },
-    "common/buildings/holding_district_buildings/zz_di_temple_citadel_district_buildings_4f95474ccb.txt": {
-      "kind": "generated",
-      "last_written_hash": "5adff1a0fdfd07e56d1182b6f00c2bd70a1a0069303b8d3cc670353705d19fb4"
-    },
-    "common/buildings/holding_district_buildings/zz_di_temple_district_buildings_b9865a8ba5.txt": {
-      "kind": "generated",
-      "last_written_hash": "e8954fa8b85344be6e41ed000f7136f0fcaec34b66926eb8ea4d8365643a8452"
-    },
-    "common/buildings/holding_district_buildings/zz_di_tribal_district_buildings_3acbbb03b6.txt": {
-      "kind": "generated",
-      "last_written_hash": "a04cf32fdca5862a518cfcd3c17c24d34a5088208fb726fb81dcc5bb5b257ccf"
-    },
-    "common/buildings/regular_district_buildings/zz_di_border_forts_district_buildings_56687f6906.txt": {
-      "kind": "generated",
-      "last_written_hash": "274c9d569f84f2c2c70c79e6a935d78671f15f880e34d802faa7e919bffda061"
-    },
-    "common/buildings/regular_district_buildings/zz_di_bureaucratic_district_buildings_aba9b76839.txt": {
-      "kind": "generated",
-      "last_written_hash": "1ac067003067238c5f2ae2938df271d92d6070a552d71593b4dc7244f7ec08d2"
-    },
-    "common/buildings/regular_district_buildings/zz_di_entertainment_district_buildings_d3f5113a51.txt": {
-      "kind": "generated",
-      "last_written_hash": "dd2c0b7036bbeb467f912123f22084a2e00c3036fc9f1ab654e6570c0cbb9ec2"
-    },
-    "common/buildings/regular_district_buildings/zz_di_guild_district_buildings_5f589ea3b9.txt": {
-      "kind": "generated",
-      "last_written_hash": "bfd88e7a385bb92f40ea6f1518711fc32468153c58f5f036dec482a63f65a597"
-    },
-    "common/buildings/regular_district_buildings/zz_di_household_district_buildings_6982fe34ea.txt": {
-      "kind": "generated",
-      "last_written_hash": "2dfef65b09811b2279be5c953c0826fedccfebb48ada95fd7313f8e3432bc7e8"
-    },
-    "common/buildings/regular_district_buildings/zz_di_mandala_district_buildings_9b2245a5ce.txt": {
-      "kind": "generated",
-      "last_written_hash": "470d05d7146f3ea5d895ba2328c0e6a0770953900ddaa6e48941f5c2b80ea792"
-    },
-    "common/buildings/regular_district_buildings/zz_di_manor_houses_district_buildings_f5d6c1817c.txt": {
-      "kind": "generated",
-      "last_written_hash": "02938d0cc45657b9f1b29e378be86ffdcd3947bd8e186ae9f721878fbdeb303f"
-    },
-    "common/buildings/regular_district_buildings/zz_di_market_district_buildings_48f5840d5a.txt": {
-      "kind": "generated",
-      "last_written_hash": "320bb76107293894c9f0d423cb4258025b230f7ba01dff8b8ecbc895571ca16b"
-    },
-    "common/buildings/regular_district_buildings/zz_di_military_district_buildings_7ee91d2a6f.txt": {
-      "kind": "generated",
-      "last_written_hash": "4cbf77b7f1e2494d1d3133ff57e266afa17b4d8a9c359d6b9874ba601f310f3a"
-    },
-    "common/buildings/regular_district_buildings/zz_di_patrician_district_buildings_64c5938991.txt": {
-      "kind": "generated",
-      "last_written_hash": "5c51c2900a14b720d228fc004673d6237d60950a862aa7797d1d7303ca04642c"
-    },
-    "common/buildings/regular_district_buildings/zz_di_port_district_buildings_6f4400a30e.txt": {
-      "kind": "generated",
-      "last_written_hash": "3de49bcedafe76d9b420e598232621b6a361af23e6144dfa4fcad22ff8dbd864"
-    },
-    "common/buildings/regular_district_buildings/zz_di_religious_community_district_buildings_754faa3783.txt": {
-      "kind": "generated",
-      "last_written_hash": "1b6f03729c7d9e2afc3a545a23da74693943bce495ed2441507b45a2113b9e5e"
-    },
-    "common/buildings/regular_district_buildings/zz_di_temple_district_buildings_cf962cf941.txt": {
-      "kind": "generated",
-      "last_written_hash": "ab646c78903022605d2e187bc4ec09ef601136063d60701164a02d25b55d0363"
-    },
-    "common/buildings/regular_district_buildings/zz_di_tribal_economy_and_prestige_district_buildings_6203b5a5a4.txt": {
-      "kind": "generated",
-      "last_written_hash": "5b0569a196164752cd5fa3dc2ebfb1281847fae241e2e5ed031fdc0b45ec2e2e"
-    },
-    "common/buildings/regular_district_buildings/zz_di_tribal_military_district_buildings_3e24a1ec8d.txt": {
-      "kind": "generated",
-      "last_written_hash": "fa7ea3c9ec15ed1717dec30de121354678a01ebf91e9f93f52071f7ea57b09a1"
-    },
-    "common/buildings/regular_district_buildings/zz_di_tribal_wanua_district_buildings_6c09bf5e69.txt": {
-      "kind": "generated",
-      "last_written_hash": "450338a751349065371260498ce9365dc9e8bcc9f0e488cd138b79ba43294639"
-    },
-    "common/buildings/regular_district_buildings/zz_di_urban_housing_district_buildings_084856cc40.txt": {
-      "kind": "generated",
-      "last_written_hash": "dd39b1761558fee2b44fdb02299aa32af6e4512f18d68a4af03d072c3e484015"
-    },
-    "common/buildings/regular_district_buildings/zz_di_villages_district_buildings_fca90cbbc7.txt": {
-      "kind": "generated",
-      "last_written_hash": "774e7c9cbc9c4207b32b1f9bc4bc5d5560b84e05cf397c014acb086ccaff903c"
-    },
-    "common/buildings/regular_district_buildings/zz_di_walls_district_buildings_b0e37c642e.txt": {
-      "kind": "generated",
-      "last_written_hash": "f472f5a162739fc637288acf0813177968314ec5a904b346a82a552093efcdc5"
-    },
-    "common/buildings/resource_district_buildings/zz_di_alum_district_buildings_23460fb81c.txt": {
-      "kind": "generated",
-      "last_written_hash": "d7e99901ab8d6426a7c787dc3dfefc3f3c096a6921f192d76526ed2acf3c0632"
-    },
-    "common/buildings/resource_district_buildings/zz_di_amber_district_buildings_7472757a93.txt": {
-      "kind": "generated",
-      "last_written_hash": "ca969d723034942008790f8cf166fca920cf17f63b4f09844fb83898158cfc70"
-    },
-    "common/buildings/resource_district_buildings/zz_di_cattle_district_buildings_07aff138cc.txt": {
-      "kind": "generated",
-      "last_written_hash": "b4f7fcfc65ff9e6bcce5fc3edec776b03b6939fffbc8801b71b211e1d28d26c8"
-    },
-    "common/buildings/resource_district_buildings/zz_di_ceramics_district_buildings_3c09682f4c.txt": {
-      "kind": "generated",
-      "last_written_hash": "3f120b458e0500458bd4379fe0f302500949f7a2d738080f76410f59b476e4cb"
-    },
-    "common/buildings/resource_district_buildings/zz_di_copper_district_buildings_ac5391e7c6.txt": {
-      "kind": "generated",
-      "last_written_hash": "c6b560f615552b5bcd476e1756c98e9464356e3e35cc5fafe0c8b5a14e504cdc"
-    },
-    "common/buildings/resource_district_buildings/zz_di_cotton_district_buildings_8b127dc175.txt": {
-      "kind": "generated",
-      "last_written_hash": "1d1d088f6a001329f94f1256b74aff2790fd851c0bcabcce3040bfa69c33cdec"
-    },
-    "common/buildings/resource_district_buildings/zz_di_dyes_district_buildings_432720275e.txt": {
-      "kind": "generated",
-      "last_written_hash": "a9ed16cf0701831a3e2e4cad0c1d508783419d6bb4ccc34f13de954000615d53"
-    },
-    "common/buildings/resource_district_buildings/zz_di_fish_district_buildings_bad25dc816.txt": {
-      "kind": "generated",
-      "last_written_hash": "a6496d37d64a39b1b3e066b7ce8f2ca41db60673f24e32fd67b6417bcbea031b"
-    },
-    "common/buildings/resource_district_buildings/zz_di_flax_district_buildings_bbfb951029.txt": {
-      "kind": "generated",
-      "last_written_hash": "79fb3c761393a4954aea7d6d87305528427e9b3364f2f95fe14071de40fb8bff"
-    },
-    "common/buildings/resource_district_buildings/zz_di_fruit_district_buildings_e3153795af.txt": {
-      "kind": "generated",
-      "last_written_hash": "ca400f5d93b8154a3a6b96ca69c931469cad647717266d537c81df1e74718253"
-    },
-    "common/buildings/resource_district_buildings/zz_di_furs_district_buildings_64200e929c.txt": {
-      "kind": "generated",
-      "last_written_hash": "f69e73cc8476c33b495905b7a1e58213599ef15cf4bcf3df97d8dd585744f535"
-    },
-    "common/buildings/resource_district_buildings/zz_di_gems_district_buildings_da5edd2f62.txt": {
-      "kind": "generated",
-      "last_written_hash": "d94e976f11125f4d3f621286ce1bd2f9f16e0f3db74bc00c6cef047ecafdcdf9"
-    },
-    "common/buildings/resource_district_buildings/zz_di_gold_district_buildings_2f160b3cf5.txt": {
-      "kind": "generated",
-      "last_written_hash": "1c5007628da105c3f6806f6b629d7ea4c2f33fe4e90920b57c81caf1bcf1b2ac"
-    },
-    "common/buildings/resource_district_buildings/zz_di_grain_district_buildings_f16ec1d4fb.txt": {
-      "kind": "generated",
-      "last_written_hash": "c7e59b243acb70a575296c1863611bbaae183c4f6dc58d872442f071ba277cda"
-    },
-    "common/buildings/resource_district_buildings/zz_di_hemp_district_buildings_b2e17952e7.txt": {
-      "kind": "generated",
-      "last_written_hash": "2a5dbe84e986800ae0eea38d62a15ab5ebda88029519709191be05018a39eb0f"
-    },
-    "common/buildings/resource_district_buildings/zz_di_honey_district_buildings_2557ef472f.txt": {
-      "kind": "generated",
-      "last_written_hash": "8ec3ce2b3f2d29d8936cd5098104542b6e18b809687022c9087bbc237ce3871b"
-    },
-    "common/buildings/resource_district_buildings/zz_di_horse_district_buildings_404e3bf8d3.txt": {
-      "kind": "generated",
-      "last_written_hash": "6e739fc0acdf8eb4375c058fab084eb49d10e8fc9facb133df033b3b53f19843"
-    },
-    "common/buildings/resource_district_buildings/zz_di_incense_district_buildings_ec16ff51d2.txt": {
-      "kind": "generated",
-      "last_written_hash": "2dce0ed58401d87ed33847dd3f9e722a363243bd44f1e441de00e68b19acaf47"
-    },
-    "common/buildings/resource_district_buildings/zz_di_iron_district_buildings_bbe1c79367.txt": {
-      "kind": "generated",
-      "last_written_hash": "740566378aaea8ffaf44d8123441d4dcbe38f14213f77ef6ad9ef49d681f92f3"
-    },
-    "common/buildings/resource_district_buildings/zz_di_ivory_district_buildings_a451de0394.txt": {
-      "kind": "generated",
-      "last_written_hash": "6f087a578e388290557c5da94cbed01441934ed38c13b483235c9f394909bfa3"
-    },
-    "common/buildings/resource_district_buildings/zz_di_jade_district_buildings_7a890c7778.txt": {
-      "kind": "generated",
-      "last_written_hash": "fa84b801a8dcfd0083d5ae4f9a3bc26abbe5ae6d6d0b38459bdb2eeb7ed1ff81"
-    },
-    "common/buildings/resource_district_buildings/zz_di_medicaments_district_buildings_5e4e2707c7.txt": {
-      "kind": "generated",
-      "last_written_hash": "2d3e2cd2c81b7b5f592792659baa5c42437fbb85e4a1ad69d2ad272c7450d907"
-    },
-    "common/buildings/resource_district_buildings/zz_di_millet_district_buildings_892d085cec.txt": {
-      "kind": "generated",
-      "last_written_hash": "dd898a5ecb0cca9b2e21468aa76cd4f1dc17ec3554f8b1f23f16b5b47a1be75c"
-    },
-    "common/buildings/resource_district_buildings/zz_di_mine_district_buildings_634a77040f.txt": {
-      "kind": "generated",
-      "last_written_hash": "47fcb338c15ee0a1159e7ee21931e5de357cba5de07e6706f462011a18848afe"
-    },
-    "common/buildings/resource_district_buildings/zz_di_oil_district_buildings_87bd5b07a7.txt": {
-      "kind": "generated",
-      "last_written_hash": "956a9532370269c1d8d38f01e2f2dd79fa4411119da524dede084e836599e7dd"
-    },
-    "common/buildings/resource_district_buildings/zz_di_rice_district_buildings_2382af614b.txt": {
-      "kind": "generated",
-      "last_written_hash": "1a30d814f8588340c92de8842a4a5dc675440f3ff07bf0591ff9fd22c97a342b"
-    },
-    "common/buildings/resource_district_buildings/zz_di_salt_district_buildings_b95788382f.txt": {
-      "kind": "generated",
-      "last_written_hash": "31532ff1ed280c639cf6af2233ab2896cafeeb9bac535bc1268dfe06209a1799"
-    },
-    "common/buildings/resource_district_buildings/zz_di_shared_resource_district_buildings_63eedcaf6a.txt": {
-      "kind": "generated",
-      "last_written_hash": "dba499213a3b52b68f6dff8e2610229b5e5ce68f283032ad4b0c396a086a93d1"
-    },
-    "common/buildings/resource_district_buildings/zz_di_silk_district_buildings_e7f60a439e.txt": {
-      "kind": "generated",
-      "last_written_hash": "26554b625f1987ef815f92634a21d129d79b15cea79a2f018d94457b28c13cce"
-    },
-    "common/buildings/resource_district_buildings/zz_di_silver_district_buildings_c318ff2f02.txt": {
-      "kind": "generated",
-      "last_written_hash": "18561f6d6d883472d010911ab96b14668118986ea94ae33edf9b4568a69e7426"
-    },
-    "common/buildings/resource_district_buildings/zz_di_spices_district_buildings_1ab0ecb18e.txt": {
-      "kind": "generated",
-      "last_written_hash": "97b3c23ac00b3d588d0438709967b1397afaee3eab97eb77462ecd288cba2e2f"
-    },
-    "common/buildings/resource_district_buildings/zz_di_stone_district_buildings_cb1c057d17.txt": {
-      "kind": "generated",
-      "last_written_hash": "fc84839fdb75f0cbd549bb1c59db30844afea0fb25e69753bda2e80bdddbfb84"
-    },
-    "common/buildings/resource_district_buildings/zz_di_sugar_district_buildings_a69cd4e05d.txt": {
-      "kind": "generated",
-      "last_written_hash": "245732787a7c7bfc8660bf5cf6abca071e6bca010f5734dfede48691390ee3d2"
-    },
-    "common/buildings/resource_district_buildings/zz_di_tea_district_buildings_987c056461.txt": {
-      "kind": "generated",
-      "last_written_hash": "35fe04fe1558be58fbd9d73ebb19b2784bc69bd0e33b73bdc529c50dff93e80b"
-    },
-    "common/buildings/resource_district_buildings/zz_di_wanua_resource_district_buildings_05e6d15b3b.txt": {
-      "kind": "generated",
-      "last_written_hash": "1954681fa40bcc1f3f8153c806054079f5e979c017cb40f798d3ad1a16ebbdc2"
-    },
-    "common/buildings/resource_district_buildings/zz_di_wine_district_buildings_5db0f6795d.txt": {
-      "kind": "generated",
-      "last_written_hash": "0ac3625dc950682faebd5fbb53abce1740f55d23c7eaed3037631832d0cdc222"
-    },
-    "common/buildings/resource_district_buildings/zz_di_wood_district_buildings_da6510ebd8.txt": {
-      "kind": "generated",
-      "last_written_hash": "b9b51ec560fc5f8a494b881d074b5f6cf376f6dce0f3ccad4f44057c851f1e0e"
-    },
-    "common/buildings/resource_district_buildings/zz_di_wool_district_buildings_31acf22d72.txt": {
-      "kind": "generated",
-      "last_written_hash": "40a1766646b5863b9de3598d7de1adfc74ac910cbd14fa669b30f1f45486ccc2"
-    },
-    "common/buildings/special_buildings/zz_di_ccp3_special_buildings_11f7b8bee4.txt": {
-      "kind": "generated",
-      "last_written_hash": "c8685634e150c0206294f57f345e9d96aef2135c814b75cf55d7cad3602bca75"
-    },
-    "common/buildings/special_buildings/zz_di_cp6_special_buildings_47fd4699b1.txt": {
-      "kind": "generated",
-      "last_written_hash": "6f80beeba65dd4977f65e7f870018904d2c7bc10696be6dc1a904b992a367dea"
-    },
-    "common/buildings/special_buildings/zz_di_cp8_special_buildings_1175ded6f4.txt": {
-      "kind": "generated",
-      "last_written_hash": "fb67c622125aeef44adb5ba60f01247b45aebab80549fadc97f1d6036f19dfc8"
-    },
-    "common/buildings/special_buildings/zz_di_legendary_buildings_0aac6ce307.txt": {
-      "kind": "generated",
-      "last_written_hash": "653d6f079fd215ce0e8a59008ca20166cc93d74f3b8c8e00d57553b949e5b11f"
-    },
-    "common/buildings/special_buildings/zz_di_special_buildings_d5e589b7c4.txt": {
-      "kind": "generated",
-      "last_written_hash": "de0fad13c2644315e68848d3d5953450bf43acc977e56af5014277e8738cc02f"
-    },
-    "common/buildings/special_buildings/zz_di_special_mines_c47aa75430.txt": {
-      "kind": "generated",
-      "last_written_hash": "4891e1ee01f0dd8b6789a053ef55d3ff654c7ee8cdff1e18f69c25bf98c17914"
-    },
-    "common/buildings/trade_post_buildings/zz_di_basic_trade_post_buildings_19949cb938.txt": {
-      "kind": "generated",
-      "last_written_hash": "08898e48fe5df61aa7954daf3da45652341f306bdf3a1f3f31de0528c5cb0176"
-    },
-    "common/buildings/trade_post_buildings/zz_di_hanseatic_kontor_buildings_965b1c0390.txt": {
-      "kind": "generated",
-      "last_written_hash": "227be712773a3a56d67e12fb55946bd7869f3cc0f6f9056ae66cae3d4082f21a"
-    },
-    "common/buildings/zz_di_ach_buildings_a7f1f4d0f3.txt": {
-      "kind": "generated",
-      "last_written_hash": "e55bb414122680d96755cf38ae1a027e5a562de66203b84d466d3613df673208"
-    },
-    "common/buildings/zz_di_duchy_capital_buildings_727d4d0376.txt": {
-      "kind": "generated",
-      "last_written_hash": "f449a43895a9c416f9d275afc272835ca25eb998a1e0c49da22f7dd7dbbfc75f"
-    },
-    "common/buildings/zz_di_duchy_office_buildings_248295281b.txt": {
-      "kind": "generated",
-      "last_written_hash": "fbb732c90f05f5219fa402750fe64a3ed78c2101c07fd41d6bf7663ea4ab0553"
+      "last_written_hash": "bfb92379972963308f3e702fe70eccca6791d5478227ab5fc5ebb0ec64d26d1b"
     },
     "common/buildings/zz_di_magic_buildings_33f07aecd5.txt": {
       "kind": "generated",
       "last_written_hash": "e9f6aeb1069f2389a238e0cf8c2f9724ba027c8aa4e13aefb06c0859aa73d83a"
     },
-    "common/buildings/zz_di_pam_buildings_be103de1f1.txt": {
-      "kind": "generated",
-      "last_written_hash": "e3514d2e617573bc0310514ad23329cad2a1f5eea11a644edd52cd56fc80aec6"
-    },
-    "common/buildings/zz_di_regular_primary_buildings_07ed770431.txt": {
-      "kind": "generated",
-      "last_written_hash": "656f9a76aa53eb661e16916e22473c890004bf0e6ebb0c9dd17a9e7f6c7e0c35"
-    },
-    "common/buildings/zz_di_tgp_great_project_buildings_7098d6408d.txt": {
-      "kind": "generated",
-      "last_written_hash": "26c544a43c61e540a132d7db8e042c2cb15988c065c0f01aed3590b9c6f7b8d9"
-    },
     "common/buildings/zz_di_zz_spn_order_buildings_e43cd91a5f.txt": {
       "kind": "generated",
       "last_written_hash": "ceae82cdf06dcda13888871b28ea2bcc5c2927b8859ad0ea7b7b7fd064300a2a"
     },
-    "common/districts/zz_di_duchy_capital_districts_cfa67165f5.txt": {
-      "kind": "generated",
-      "last_written_hash": "4e864946f01d4abaeb682153b5c0c1376e31ebee07ea5988b984ec3cbb426fa3"
-    },
-    "common/districts/zz_di_great_districts_1449d063a6.txt": {
-      "kind": "generated",
-      "last_written_hash": "debff8eb25027e72ad7c3fedc8c1e67649ff9b02ffcc901b04cc5c38dc1741a3"
-    },
-    "common/districts/zz_di_regular_districts_6617a11cf6.txt": {
-      "kind": "generated",
-      "last_written_hash": "ff4930f518207a5c398c301c8dfb5b6ffa7899a2f6ce453f3b48ddb10462ee7f"
-    },
-    "common/districts/zz_di_resource_districts_765051f75e.txt": {
-      "kind": "generated",
-      "last_written_hash": "47b88ed8717ed6b6133d6c2469cac3a844c6dcb5726e1ba6ebe6ee1ffff82aa3"
-    },
-    "common/districts/zz_di_trade_post_districts_f4594d4e3e.txt": {
-      "kind": "generated",
-      "last_written_hash": "6badc60cc134ec3be222f967ea92f10384060a64c777626b4343522364f8f79e"
-    },
     "reports/building_requirement_overrides.json": {
       "kind": "generated",
-      "last_written_hash": "a2771f99d5bf77a7e5d2dd0488850845aa0eacbfdd1a7890cf28a6bb5ad1a284"
+      "last_written_hash": "ca2fe44bc360353223dc963fc887046b291956cbf96ad1e87cd39a80393ce87f"
     },
     "gui/DI_title_manager_templates/DI_title_manager_slots_template.gui": {
       "kind": "generated",
-      "last_written_hash": "870881e8ee8fec7a76708266ee0248953e0f1fa83ad1a385dd35e490c6a5bb5a"
+      "last_written_hash": "48a75dc25fefc2d8884b492dc3d48c37c00a043565792f89929c1ba634e3ad4f"
     },
     "common/scripted_guis/DI_title_manager_slots_sgui.txt": {
       "kind": "generated",
@@ -537,67 +173,67 @@
     },
     "localization/english/gui/DI_title_manager_slots_l_english.yml": {
       "kind": "generated",
-      "last_written_hash": "4f00fe6bcd31afdf4d56266adacbe622a38b015d4ca83260b13346b6bc192b36"
+      "last_written_hash": "511fc5e361667db0456fab28f6859a7ff4317db80acb76025e11e224415ff7ff"
     },
     "gui/DI_title_manager_templates/DI_title_manager_domiciles.gui": {
       "kind": "generated",
-      "last_written_hash": "dfedffd0ac995926ad15034e0b3c7b83e2526b0cf70b412cdf6cd67239294134"
+      "last_written_hash": "47aeec5905a7f64a8a365ed070ca51275a9c858ad8b894c11a3294fec641541d"
     },
     "common/scripted_effects/DI_title_manager_domiciles_effects.txt": {
       "kind": "generated",
-      "last_written_hash": "6eb0cd1dd4608ff1e5105af60980ef01169495fd663ccca531942bfbfdaec5a0"
+      "last_written_hash": "8f578074b53ac67afb1171b78f4ed526a4456adcf0c48bd37a42c1267875d460"
     },
     "common/scripted_guis/DI_title_manager_domiciles_sgui.txt": {
       "kind": "generated",
-      "last_written_hash": "518e1f9c7386bb244c679d4b5ed5e000e30a69627bf2722b0dd9f03e3202812d"
+      "last_written_hash": "52f82e860a8e3a4951c52f7719f17eb740575f73cd756b71510f298b942ce3e4"
     },
     "common/scripted_triggers/DI_title_manager_domiciles_triggers.txt": {
       "kind": "generated",
-      "last_written_hash": "cd14bae850ae29fe8bf6373a34a1d8147aced2d16d6e04b66fc4a358a476db3b"
+      "last_written_hash": "22682cc91075cd17de773fcb93a6b3270e6a483b19b46198df1fd88a2699e791"
     },
     "localization/english/gui/DI_title_manager_domiciles_l_english.yml": {
       "kind": "generated",
-      "last_written_hash": "17e723c001b6e97574189f6c91902e534947cf07920bfcb0762a28bc6b7eb384"
+      "last_written_hash": "dd6e102b4bd23582df43d5b38ece2ad682ef113775a8b678407caeeed62409d6"
     },
     "localization/french/gui/DI_title_manager_domiciles_l_french.yml": {
       "kind": "generated",
-      "last_written_hash": "76e5fddf8d59b8be1012ae50a252b57ae479a7b5c7c510bfb18d5e3771c9a620"
+      "last_written_hash": "1a15f399fb403b87b8cd194568466772b489c9b2af71c1a98b3c420f6f332cd5"
     },
     "localization/german/gui/DI_title_manager_domiciles_l_german.yml": {
       "kind": "generated",
-      "last_written_hash": "fcad1bcf9477910d00144b983d5251f1ad7904d70583ac80b77df9cfc8530168"
+      "last_written_hash": "2606b2cfccf07d8b48fbdaafcb629ad4b9b91cf0f60945ccb80b5baae4de02b6"
     },
     "localization/spanish/gui/DI_title_manager_domiciles_l_spanish.yml": {
       "kind": "generated",
-      "last_written_hash": "57ad54c47f55622a4401db225acbfd82a3f67eab70ae33c6c15942d461d6bf01"
+      "last_written_hash": "1bda1e0927606ef3c1303528b4945422fbf1aa6cf8dfcb7ca09917ef9b11edd5"
     },
     "localization/russian/gui/DI_title_manager_domiciles_l_russian.yml": {
       "kind": "generated",
-      "last_written_hash": "94ec27231cd91758bc1d2c304baa08c862e6ed14e84bb50c8ef01b36a78652ba"
+      "last_written_hash": "bb3fa3f9e3870ba59eaca5f916d94631a7b2770638eefe932d95856e3b7e51d5"
     },
     "localization/simp_chinese/gui/DI_title_manager_domiciles_l_simp_chinese.yml": {
       "kind": "generated",
-      "last_written_hash": "a02cea0a36d2db933c9fe8851d1b57025ae7684accc27d84c3fe38758c316e9d"
+      "last_written_hash": "33875ba4777dd2013009a6ce7f0b649ed2a21debe9685d2a7c0dfd40c1b5023f"
     },
     "localization/korean/gui/DI_title_manager_domiciles_l_korean.yml": {
       "kind": "generated",
-      "last_written_hash": "6949d9d83894f88665f08ade570008892cf6caddf270fecd57fe34e86440564a"
+      "last_written_hash": "ccf30ab9f2e6db89a26cbf8c8cacfc66adae558ba89ee6736e6b59a6c2c4daa9"
     },
     "localization/japanese/gui/DI_title_manager_domiciles_l_japanese.yml": {
       "kind": "generated",
-      "last_written_hash": "328b3cf0a38db816350be6baee677335ca72e11872d2782c3d93916c338e4e01"
+      "last_written_hash": "380a68dd25f6e6d2cf94a57ec5d79fe31421e5d757262331ea8841848325b4f4"
     },
     "localization/polish/gui/DI_title_manager_domiciles_l_polish.yml": {
       "kind": "generated",
-      "last_written_hash": "e2183114e18f3f874fc2ba190cf653f3c655944ffc199cbc0deea8815922c355"
+      "last_written_hash": "531e4a31cc8ecf64980c0747d3fcf37a5695e7c91df16528b0e2960a72f92ce8"
     },
     "gui/DI_character_editor_templates/DI_ce_tracked_trait_marker_buttons.gui": {
       "kind": "generated",
-      "last_written_hash": "4d5249b47539a2bb102072c967a55e844aa9b9f925d5627015a930061818ebf9"
+      "last_written_hash": "bfc6b6e0c732f55481ce892257ea0ca73bb859e3d6d421c24e7951417c06eb6d"
     },
     "common/scripted_effects/DI_trait_effects.txt": {
       "kind": "generated",
-      "last_written_hash": "cdb63b2e6005545e33cccff3f375b1cce9e168e2a7b5c0aa0d778aa9ca45e753"
+      "last_written_hash": "d43974b0f86561974eb0d79f5ec2761ded231c7994a356df92d9c90ca6331d7e"
     },
     "gui/DI_button.gui": {
       "kind": "baseline_copy",
@@ -620,7 +256,7 @@
     },
     "common/scripted_effects/DI_generated_court_position_profiles.txt": {
       "kind": "generated",
-      "last_written_hash": "3c4ef30ca37f3e4ee95c69b12782aa0ed58a6cb256704bdae8ffc119c52383e6"
+      "last_written_hash": "3b0bb0bb9b8b2cb5dda5eac6a900f2ddb3e61b1692493081b19af85083443e09"
     },
     "common/scripted_guis/DI_generated_court_position_availability_sgui.txt": {
       "kind": "generated",
@@ -636,19 +272,19 @@
     },
     "common/scripted_guis/DI_dynamic_court_position_spawner_sgui.txt": {
       "kind": "generated",
-      "last_written_hash": "8c0f1b34b03c5673f3eaeac6b9f0b3602b2132fac8454080dd9e7e68fec3feaa"
+      "last_written_hash": "b926972f31e05888301ce7e97f25e7707546a5e4c26b8fb2112a33a62e918378"
     },
     "gui/DI_character_spawner_templates/DI_dynamic_court_position_list.gui": {
       "kind": "generated",
-      "last_written_hash": "a484fcf066481f32217300c5c03449c1b293cda1151288c9476021ea03b48bf1"
+      "last_written_hash": "8161d3e8113714c62487cc7d2e85357771705fe6b90d9ba65f466c89a3b891a6"
     },
     "localization/english/gui/DI_court_position_categories_l_english.yml": {
       "kind": "generated",
-      "last_written_hash": "a565626bd8ea83864639866229215497a04d01c15f46c68bef4738dda0ba681b"
+      "last_written_hash": "4f1205f892d4a45fbb8438a759cd9976f10052ab572d1bddaf5ed587615fe186"
     },
     "reports/court_position_validity.json": {
       "kind": "generated",
-      "last_written_hash": "87e8165d0e19376becd7ec3bb9f374a5d069e37c9342bc2501766b3f46a3af95"
+      "last_written_hash": "50f99412f95293dd55083e2ad651783d10e4cd0fcf88105154e372a58bf14b72"
     },
     "localization/french/gui/DI_building_categories_l_french.yml": {
       "kind": "generated",
@@ -664,7 +300,7 @@
     },
     "localization/french/gui/DI_title_manager_slots_l_french.yml": {
       "kind": "generated",
-      "last_written_hash": "26a1d5f4def743ea2f820929745c1f67612cadc96416c19345d613f14cbc563c"
+      "last_written_hash": "9063b79b2d42cc505e6a766773595f7947d2727d902d489ebed7eca7bbef26c4"
     },
     "localization/german/gui/DI_building_categories_l_german.yml": {
       "kind": "generated",
@@ -680,7 +316,7 @@
     },
     "localization/german/gui/DI_title_manager_slots_l_german.yml": {
       "kind": "generated",
-      "last_written_hash": "c4d1686ef21056bfe4f15a729aa810e88ee8ffc03f6cbfbbf191b4a489ac0fbb"
+      "last_written_hash": "d23a2ccc597db95214693621b3b1f8ad7e82996a1caab26e86ab56eca72c9569"
     },
     "localization/japanese/gui/DI_building_categories_l_japanese.yml": {
       "kind": "generated",
@@ -696,7 +332,7 @@
     },
     "localization/japanese/gui/DI_title_manager_slots_l_japanese.yml": {
       "kind": "generated",
-      "last_written_hash": "f731bc752ef252bacda33ae3c0aef42db0120758167bcb3640bb1531a1650370"
+      "last_written_hash": "3397f6fc351a65b4c0b39753e2e553055ee64e8a43efa535d74202053cbcdae6"
     },
     "localization/korean/gui/DI_building_categories_l_korean.yml": {
       "kind": "generated",
@@ -712,7 +348,7 @@
     },
     "localization/korean/gui/DI_title_manager_slots_l_korean.yml": {
       "kind": "generated",
-      "last_written_hash": "adb8347ec8beebb50a48e6483641980afb0986999ca1d2c93189e6b72e066c54"
+      "last_written_hash": "2dd9402d05106e2479cc4d725d65664cb434d96bd2d4db85cafa7100867731d0"
     },
     "localization/polish/gui/DI_building_categories_l_polish.yml": {
       "kind": "generated",
@@ -728,7 +364,7 @@
     },
     "localization/polish/gui/DI_title_manager_slots_l_polish.yml": {
       "kind": "generated",
-      "last_written_hash": "d205fab7310e39daf41abbfcc6861c6fb0e242facb612bf0a4db6bfffc705bb9"
+      "last_written_hash": "362a20d7a88c631fd23255172fb036f5c929043f73f55c3f6fbe25069cb079d7"
     },
     "localization/russian/gui/DI_building_categories_l_russian.yml": {
       "kind": "generated",
@@ -744,7 +380,7 @@
     },
     "localization/russian/gui/DI_title_manager_slots_l_russian.yml": {
       "kind": "generated",
-      "last_written_hash": "3a5afe2cf25c505d476eb251e0e1739d519cf4956dbb6ad54349d7338a68c261"
+      "last_written_hash": "6b6adf596d39d7b0e500a1901199e23c577c8ebfd5a3c841b9f104d51ce4a1b2"
     },
     "localization/simp_chinese/gui/DI_building_categories_l_simp_chinese.yml": {
       "kind": "generated",
@@ -760,7 +396,7 @@
     },
     "localization/simp_chinese/gui/DI_title_manager_slots_l_simp_chinese.yml": {
       "kind": "generated",
-      "last_written_hash": "f6151389f802a3cb83b19e390f54dcaa4d65fdf6e050d2ca183b3481cac821ce"
+      "last_written_hash": "77f37fa812148331f4b2d0ec9197a811925db58d141957935197c818c26493ee"
     },
     "localization/spanish/gui/DI_building_categories_l_spanish.yml": {
       "kind": "generated",
@@ -776,7 +412,139 @@
     },
     "localization/spanish/gui/DI_title_manager_slots_l_spanish.yml": {
       "kind": "generated",
-      "last_written_hash": "d4a536559e0116f7b1ca2b39b04d2a1f0bdd0bd28e98cdda518b9e46b2b65b76"
+      "last_written_hash": "76b1034a0839bf2df680a9abe1afc2ebafd574c32695cda5a9813603818dbf2e"
+    },
+    "gui/DI_army_spawner_templates/DI_as_composer_catalog.gui": {
+      "kind": "generated",
+      "last_written_hash": "e3dd645fa0e23088f30f8d304e4840506e684d411b88a37e4d1deb2a4d3ba988"
+    },
+    "common/scripted_effects/DI_army_spawner_maa_catalog.txt": {
+      "kind": "generated",
+      "last_written_hash": "18c593471d63039c93c2d2033dec45f252f53b0f12ce1497f23fd0463d259ea8"
+    },
+    "common/scripted_triggers/DI_title_manager_building_level_triggers.txt": {
+      "kind": "generated",
+      "last_written_hash": "cf127b041a134797d391dc6f18e9bb9d57e987aa7a4f506e1462c629906c0fb7"
+    },
+    "gui/DI_title_manager_templates/DI_tm_province_type_filters.gui": {
+      "kind": "generated",
+      "last_written_hash": "75a7a7a151246ef9a31d2cf9b2b2ff63fbe3fc127a1f9fe366323b4a4a447c8a"
+    },
+    "common/scripted_triggers/DI_tm_province_type_filters.txt": {
+      "kind": "generated",
+      "last_written_hash": "19304c1c41e2c88ed5b69bfe87a394bcf811ccaf4cce2a503c1eb1516c9e678b"
+    },
+    "gui/DI_title_manager_templates/DI_tm_domicile_type_filters.gui": {
+      "kind": "generated",
+      "last_written_hash": "cafbf4bf7bb8cf9a2c99c5c52737d87319b41320174a3bd6869a6849cae24934"
+    },
+    "common/scripted_triggers/DI_tm_domicile_type_filters.txt": {
+      "kind": "generated",
+      "last_written_hash": "447a61e2cd68a47005b3e9966ddfd30973fb32966afc9c4d6e7f0afbf6f24995"
+    },
+    "gui/DI_generated_dynasty_legacies.gui": {
+      "kind": "generated",
+      "last_written_hash": "b820735a3ef723ab4cd5791d7d7c0946e06dcefad320b556a486884da3817236"
+    },
+    "common/scripted_guis/DI_generated_dynasty_legacies_sgui.txt": {
+      "kind": "generated",
+      "last_written_hash": "287ffae15c2693b9a0fe2d26be1df1cd4571902fcadd0721bef935b6e5393beb"
+    },
+    "common/scripted_effects/DI_generated_dynasty_legacies_effects.txt": {
+      "kind": "generated",
+      "last_written_hash": "5a322bf625a8175e75ba241944dbb86195d9a1546b7b0f7c153ffd49b52c95c6"
+    },
+    "reports/dynasty_trait_choices.json": {
+      "kind": "generated",
+      "last_written_hash": "5faebbc9bd61751eb0da87d19ece0ba61c6f6791381970e0fdbdd865c05567bc"
+    },
+    "common/script_values/DI_generated_dynasty_legacies_values.txt": {
+      "kind": "generated",
+      "last_written_hash": "52b1835b0284a98e506f5aa0c07c8e6cb85f046def85dd8c97c5e08e7c267eea"
+    },
+    "localization/english/gui/DI_generated_dynasty_legacy_categories_l_english.yml": {
+      "kind": "generated",
+      "last_written_hash": "f8def8bdb6474e51636a8dcb48570b83f46231d49cb4ca045682cf5aaad761d3"
+    },
+    "localization/french/gui/DI_generated_dynasty_legacy_categories_l_french.yml": {
+      "kind": "generated",
+      "last_written_hash": "2b713f8701a9da2434464910f159c418bebe946df3518e009aa2d0151e365dbf"
+    },
+    "localization/german/gui/DI_generated_dynasty_legacy_categories_l_german.yml": {
+      "kind": "generated",
+      "last_written_hash": "73345226ee2b8a6136ccbfa09eac38ad533ebdb3be016a61f3fb0f6899f0c50a"
+    },
+    "localization/spanish/gui/DI_generated_dynasty_legacy_categories_l_spanish.yml": {
+      "kind": "generated",
+      "last_written_hash": "335892355ed38462a1dbd9e519156dfa4d24c96213471d83f13964cb3ab38694"
+    },
+    "localization/russian/gui/DI_generated_dynasty_legacy_categories_l_russian.yml": {
+      "kind": "generated",
+      "last_written_hash": "f637fc14f9d01a94b3bae4234ca21baa0fc34cf2305140e3e76a40572d23ef91"
+    },
+    "localization/simp_chinese/gui/DI_generated_dynasty_legacy_categories_l_simp_chinese.yml": {
+      "kind": "generated",
+      "last_written_hash": "eeeeb124512c9b2c31a9d4c11ca0b2ac46a6d48d643f8ee224b58a588f704b4b"
+    },
+    "localization/korean/gui/DI_generated_dynasty_legacy_categories_l_korean.yml": {
+      "kind": "generated",
+      "last_written_hash": "f273420035c028196706ca269b0615aecb4f9f2aedc99609f417d1fceb1e843b"
+    },
+    "localization/japanese/gui/DI_generated_dynasty_legacy_categories_l_japanese.yml": {
+      "kind": "generated",
+      "last_written_hash": "5194211af9c09b23522046657d49d6455948197970ddea1236a5a3016d8ae2cd"
+    },
+    "localization/polish/gui/DI_generated_dynasty_legacy_categories_l_polish.yml": {
+      "kind": "generated",
+      "last_written_hash": "b9b2a90711051e0ab64ce54772d7628ffa58c731567571d1538fb2b4f7853e1a"
+    },
+    "common/scripted_effects/DI_generated_death_methods_effects.txt": {
+      "kind": "generated",
+      "last_written_hash": "bcd150101759843b45a7c538d127d1e55c986197f3e2fbc8c37bde928026a43e"
+    },
+    "gui/DI_generated_death_methods.gui": {
+      "kind": "generated",
+      "last_written_hash": "e7d1e86b53f4028731c57133b14787f2df578315264d28404feaa7aa74bfc4c6"
+    },
+    "localization/english/gui/DI_generated_death_methods_l_english.yml": {
+      "kind": "generated",
+      "last_written_hash": "a8ca7fdbbdb978471d2e64565b88b8496b4adb277c28e03b99b689a9697038b8"
+    },
+    "localization/french/gui/DI_generated_death_methods_l_french.yml": {
+      "kind": "generated",
+      "last_written_hash": "15fd9ac873fbc71cadea86d268d34a08165517cd5917d7c8dc5afc929dccbb6b"
+    },
+    "localization/german/gui/DI_generated_death_methods_l_german.yml": {
+      "kind": "generated",
+      "last_written_hash": "6f0093903cc5deccaa316c2bcd9a8573d9dd36b5e31da274bf3f84b32a60d2ab"
+    },
+    "localization/spanish/gui/DI_generated_death_methods_l_spanish.yml": {
+      "kind": "generated",
+      "last_written_hash": "59e12e4d91f9cb2ea1e98d36436bce7d684345e49a7112905d15d70c1b81bba9"
+    },
+    "localization/russian/gui/DI_generated_death_methods_l_russian.yml": {
+      "kind": "generated",
+      "last_written_hash": "7a6503e49f83570e54915601d189c9f7e85347ba794e0ed22cadedf8f3e404a1"
+    },
+    "localization/simp_chinese/gui/DI_generated_death_methods_l_simp_chinese.yml": {
+      "kind": "generated",
+      "last_written_hash": "c78391a61fa8a7500c164a009f230b6058e8684ba3bd81c7aefbfa3d333d67d8"
+    },
+    "localization/korean/gui/DI_generated_death_methods_l_korean.yml": {
+      "kind": "generated",
+      "last_written_hash": "73035ab27a7680152017240b2896c3735d801330cc9c9480c937ccc12ae9bef6"
+    },
+    "localization/japanese/gui/DI_generated_death_methods_l_japanese.yml": {
+      "kind": "generated",
+      "last_written_hash": "6d6ba68da3162fae3f6c4a96fe39dc049550d9ec7fabebd3c11e0e4c22bcd0fd"
+    },
+    "localization/polish/gui/DI_generated_death_methods_l_polish.yml": {
+      "kind": "generated",
+      "last_written_hash": "889013a52a03d64992d97862776cbb4da4e40738dace8bcc944546390c68a610"
+    },
+    "reports/death_reasons.json": {
+      "kind": "generated",
+      "last_written_hash": "8b3c527608ee316d754c59f8cd5142c25512fbe177a968e587d2236cf32c2686"
     }
   }
 }

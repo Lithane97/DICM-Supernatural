@@ -4,4 +4,5 @@ tags={
 	"Utilities"
 }
 name="DICM - Supernatural Compatch"
-supported_version="1.21.0.3"
+supported_version="1.21.1"
+remote_file_id="3847720300"
